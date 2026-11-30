@@ -6,7 +6,7 @@ title: "Formalize PSPACE versus EXPTIME in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pspace-versus-exptime/#step-pm-085-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of PSPACE 
 ### Unlocks
 
 - [[programs/pspace-versus-exptime/pm-085-frontier|Map barriers, subcases & attack frontier for PSPACE versus EXPTIME]]
+- [[programs/pspace-versus-exptime/frt_237d24fc9276|Push the frontier: PSPACE versus EXPTIME]]
 
 <!-- agihome:end -->
 

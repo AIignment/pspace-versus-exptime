@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for PSPACE versus EXPTIME"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pspace-versus-exptime/#step-pm-085-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/pspace-versus-exptime/pm-085-formalize|Formalize PSPACE versus EXPTIME in Lean 4]]
+
+### Unlocks
+
+- [[programs/pspace-versus-exptime/frt_237d24fc9276|Push the frontier: PSPACE versus EXPTIME]]
 
 <!-- agihome:end -->
 

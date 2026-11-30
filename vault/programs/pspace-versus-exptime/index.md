@@ -27,6 +27,8 @@ Determine whether PSPACE=EXPTIME for languages over finite binary strings in the
 
 - [[programs/pspace-versus-exptime/pm-085-formalize|Formalize PSPACE versus EXPTIME in Lean 4]] `verified` · w20
 - [[programs/pspace-versus-exptime/pm-085-frontier|Map barriers, subcases & attack frontier for PSPACE versus EXPTIME]] `verified` · w30
+- [[programs/pspace-versus-exptime/frt_237d24fc9276|Push the frontier: PSPACE versus EXPTIME]] `verified` · w60
+- [[programs/pspace-versus-exptime/task_ee536384d5e0e8de|Compress monochromatic runs in clocked games with bounded owner changes]] `verified` · w10
 
 <!-- agihome:end -->
 
